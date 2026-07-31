@@ -1,0 +1,88 @@
+  <div class="section" id="sec-8">
+    <div class="sec-head" style="background:var(--coral-light)">
+      <h2 style="color:#712B13">الجزء الرابع — الميزانية التقديرية للأنشطة</h2>
+      <span class="sec-badge" style="background:var(--coral);color:#fff">إلزامي</span>
+    </div>
+    <div class="sec-body">
+      <div class="info-box">يُعدُّ هذا الجدول المدير مع الوكيل الفرعي للإيرادات والنفقات، ثم يُعرض على اللجنة البيداغوجية لإبداء الرأي والمصادقة.</div>
+
+      <div class="sub-title">جدول 1 — النفقات التقديرية</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-depenses">
+        <thead><tr><th>#</th><th>البند الرئيسي للنفقات</th><th>البند الفرعي للنفقات</th><th>وصف مختصر</th><th>المبلغ التقديري (دج)</th><th></th></tr></thead>
+        <tbody id="tbody-depenses">
+          <tr><td>1</td><td><input type="text" value="مصاريف تكاليف التشغيل"></td><td><input type="text" value="فواتير الماء والكهرباء والغاز"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0" class="montant-dep" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+          <tr><td>2</td><td><input type="text" value="مصاريف تكاليف التشغيل"></td><td><input type="text" value="خدمات الاتصالات والإنترنت"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0" class="montant-dep" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+          <tr><td>3</td><td><input type="text" value="مصاريف تكاليف التشغيل"></td><td><input type="text" value="خدمات الصيانة والتصليح"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0" class="montant-dep" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+          <tr><td>4</td><td><input type="text" value="مصاريف تكاليف التشغيل"></td><td><input type="text" value="الترطيب (بالتوقيت الجزئي)"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0" class="montant-dep" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+          <tr><td>5</td><td><input type="text" value="مصاريف تكاليف التشغيل"></td><td><input type="text" value="التوثيق والطباعة"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0" class="montant-dep" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+          <tr><td>6</td><td><input type="text" value="مصاريف الأنشطة والنوادي"></td><td><input type="text" value="تكاليف تنظيم ورشات العمل والنوادي"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0" class="montant-dep" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+          <tr><td>7</td><td><input type="text" value="مصاريف الأنشطة والنوادي"></td><td><input type="text" value="تكاليف الرحلات والتبادلات"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0" class="montant-dep" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+          <tr><td>8</td><td><input type="text" value="مصاريف الأنشطة والنوادي"></td><td><input type="text" value="تكاليف الفعاليات الثقافية والفنية والعروض"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0" class="montant-dep" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+          <tr><td>9</td><td><input type="text" value="مصاريف الأنشطة والنوادي"></td><td><input type="text" value="جوائز وهدايا للمشاركين"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0" class="montant-dep" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+          <tr><td>10</td><td><input type="text" value="مصاريف الأنشطة والنوادي"></td><td><input type="text" value="إكراميات الاستقبال للمنخرطين"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0" class="montant-dep" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+          <tr><td>11</td><td><input type="text" value="مصاريف الأنشطة والنوادي"></td><td><input type="text" value="النقل والإطعام والإيواء"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0" class="montant-dep" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+          <tr><td>12</td><td><input type="text" value="مصاريف التجهيزات والمعدات"></td><td><input type="text" value="شراء تجهيزات مكتبية"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0" class="montant-dep" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+          <tr><td>13</td><td><input type="text" value="مصاريف التجهيزات والمعدات"></td><td><input type="text" value="شراء معدات رياضية وثقافية"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0" class="montant-dep" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+          <tr><td>14</td><td><input type="text" value="مصاريف التجهيزات والمعدات"></td><td><input type="text" value="صيانة وتصليح التجهيزات"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0" class="montant-dep" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+          <tr><td>15</td><td><input type="text" value="مصاريف متنوعة وغير متوقعة"></td><td><input type="text" value="مصاريف إدارية متفرقة"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0" class="montant-dep" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+        </tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addDepRow()">+ إضافة بند مصروف</button>
+      <button class="btn-add-row" style="border-color:var(--green);color:var(--green-dark)" onclick="exportTableCSV('tbody-depenses',['#','البند الرئيسي','البند الفرعي','وصف مختصر','المبلغ التقديري (دج)'],'جدول_النفقات_التقديرية')">⬇️ تصدير الجدول CSV</button>
+      <div style="text-align:left;margin-top:12px;font-size:15px;font-weight:700;color:var(--coral)">
+        الإجمالي العام للميزانية التقديرية (النفقات): <span id="total-dep" style="font-size:18px">0</span> دج
+      </div>
+
+      <div class="divider"></div>
+      <div class="sub-title">جدول 2 — الإيرادات والمداخيل من الأنشطة والخدمات (بعنوان الموسم السابق)</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-recettes">
+        <thead><tr><th>#</th><th>البند الرئيسي</th><th>نوع النشاط أو الخدمة</th><th>وصف موجز</th><th>عدد المستفيدين</th><th>المبلغ المحصَّل (دج)</th><th></th></tr></thead>
+        <tbody id="tbody-recettes">
+          <tr><td>1</td><td><input type="text" value="حقوق الانخراط"></td><td><input type="text" placeholder="نوع النشاط"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0"></td><td><input type="number" placeholder="0" class="montant-rec" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+          <tr><td>2</td><td><input type="text" value="المشاركة في النشاطات"></td><td><input type="text" placeholder="نوع النشاط"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0"></td><td><input type="number" placeholder="0" class="montant-rec" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+          <tr><td>3</td><td><input type="text" value="الإيواء"></td><td><input type="text" placeholder="نوع الخدمة"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0"></td><td><input type="number" placeholder="0" class="montant-rec" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+          <tr><td>4</td><td><input type="text" value="الإطعام"></td><td><input type="text" placeholder="نوع الخدمة"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0"></td><td><input type="number" placeholder="0" class="montant-rec" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+          <tr><td>5</td><td><input type="text" value="مساهمة الجمعيات المتعاقدة"></td><td><input type="text" placeholder="اسم الجمعية"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0"></td><td><input type="number" placeholder="0" class="montant-rec" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+          <tr><td>6</td><td><input type="text" value="خدمات متنوعة (OHB)"></td><td><input type="text" placeholder="نوع الخدمة"></td><td><input type="text" placeholder="وصف"></td><td><input type="number" placeholder="0"></td><td><input type="number" placeholder="0" class="montant-rec" oninput="calcTotal()"></td><td><button class="btn-del" onclick="delRow(this);calcTotal()">✕</button></td></tr>
+        </tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRecRow()">+ إضافة مصدر إيراد</button>
+      <button class="btn-add-row" style="border-color:var(--green);color:var(--green-dark)" onclick="exportTableCSV('tbody-recettes',['#','البند الرئيسي','نوع النشاط أو الخدمة','وصف موجز','عدد المستفيدين','المبلغ المحصَّل (دج)'],'جدول_الإيرادات')">⬇️ تصدير الجدول CSV</button>
+      <div style="text-align:left;margin-top:12px;font-size:15px;font-weight:700;color:var(--green)">
+        المجموع العام للإيرادات: <span id="total-rec" style="font-size:18px">0</span> دج
+      
+
+      <!-- ── مصادر الاعتمادات ── -->
+      <div class="field-section-title" style="background:#185FA5;color:#fff;padding:6px 14px;font-size:13.5px;font-weight:800;border-radius:4px;margin:16px 0 10px">جدول 3 — تفصيل مصادر الاعتمادات حسب الجهة المانحة</div>
+      <div class="table-wrapper">
+        <table class="dyn-table" id="table-credits">
+          <thead><tr><th>#</th><th>الجهة المانحة للاعتماد</th><th>نوع الاعتماد</th><th>المبلغ المرصود (دج)</th><th>الغرض من الاعتماد</th><th></th></tr></thead>
+          <tbody id="tbody-credits">
+            <tr><td>1</td><td><select><option>ديوان مؤسسات الشباب (ODEJ)</option><option>مديرية الشباب والرياضة (DJS)</option><option>البلدية</option><option>الولاية</option><option>وزارة الشباب</option><option>جمعية شريكة</option></select></td><td><input type="text" value="اعتماد التسيير"></td><td><input type="number" class="cr-val" value="0" oninput="calcCredits()"></td><td><input type="text"></td><td><button class="btn-del" onclick="delRow(this);calcCredits()">✕</button></td></tr>
+            <tr><td>2</td><td><select><option>ديوان مؤسسات الشباب (ODEJ)</option><option>مديرية الشباب والرياضة (DJS)</option><option>البلدية</option><option>الولاية</option><option>وزارة الشباب</option><option>جمعية شريكة</option></select></td><td><input type="text" value="اعتماد التجهيز"></td><td><input type="number" class="cr-val" value="0" oninput="calcCredits()"></td><td><input type="text"></td><td><button class="btn-del" onclick="delRow(this);calcCredits()">✕</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <button class="btn-add-row" onclick="addCreditRow()">+ إضافة مصدر اعتماد</button>
+      <div class="budget-total" style="margin-top:8px">إجمالي الاعتمادات: <span id="total-credits">0</span> دج</div>
+
+      <!-- ── جدول المواد الاستهلاكية ── -->
+      <div class="field-section-title" style="background:#D85A30;color:#fff;padding:6px 14px;font-size:13.5px;font-weight:800;border-radius:4px;margin:16px 0 10px">جدول 4 — برنامج اقتناء المواد الاستهلاكية والتموينية</div>
+      <div class="table-wrapper">
+        <table class="dyn-table" id="table-consommable">
+          <thead><tr><th>#</th><th>المادة الاستهلاكية</th><th>الوحدة</th><th>الكمية المطلوبة</th><th>السعر التقديري للوحدة (دج)</th><th>المجموع (دج)</th><th>التخصيص</th><th></th></tr></thead>
+          <tbody id="tbody-consommable">
+            <tr><td>1</td><td><input type="text" value="أدوات الكتابة والرسم"></td><td><input type="text" value="علبة"></td><td><input type="number" class="cq" value="0" oninput="calcConso(this)"></td><td><input type="number" class="cp" value="0" oninput="calcConso(this)"></td><td class="cm">0</td><td><input type="text"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+            <tr><td>2</td><td><input type="text" value="مواد النظافة والتعقيم"></td><td><input type="text" value="قارورة"></td><td><input type="number" class="cq" value="0" oninput="calcConso(this)"></td><td><input type="number" class="cp" value="0" oninput="calcConso(this)"></td><td class="cm">0</td><td><input type="text"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <button class="btn-add-row" onclick="addConsoRow()">+ إضافة مادة استهلاكية</button></div>
+
+      <div class="btn-toolbar">
+        <button class="btn-nav" onclick="goStep(7)">→ السابق</button>
+        <button class="btn-nav primary" onclick="goStep(9)">التالي ←</button>
+      </div>
+    </div>
+  </div>
+

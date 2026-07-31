@@ -1,0 +1,125 @@
+<!-- MODALS -->
+<div class="modal-overlay" id="modal-manager">
+  <div class="modal-box">
+    <div class="modal-head"><h3>🗂 سجل البرامج التربوية المحفوظة</h3><button class="modal-close" onclick="closeModal('modal-manager')">✕</button></div>
+    <div class="modal-body"><div id="rec-list-container"></div></div>
+    <div class="modal-footer" style="flex-wrap:wrap">
+      <button class="btn-nav" onclick="closeModal('modal-manager')">إغلاق</button>
+      <button class="btn-nav" style="border-color:var(--amber);color:var(--amber)" onclick="exportAllRecordsBackup()">⬇️ نسخة احتياطية شاملة (JSON)</button>
+      <button class="btn-nav primary" onclick="quickSave();renderRecordsList()">💾 حفظ الحالي</button>
+    </div>
+  </div>
+</div>
+<div class="modal-overlay" id="modal-rename">
+  <div class="modal-box" style="max-width:420px">
+    <div class="modal-head"><h3>✏️ تعديل اسم البرنامج</h3><button class="modal-close" onclick="closeModal('modal-rename')">✕</button></div>
+    <div class="modal-body">
+      <label style="font-size:13px;font-weight:700;color:var(--muted);display:block;margin-bottom:6px">اسم البرنامج التربوي</label>
+      <input class="rename-input" id="rename-input" type="text" placeholder="اسم مميز للبرنامج...">
+    </div>
+    <div class="modal-footer">
+      <button class="btn-nav" onclick="closeModal('modal-rename')">إلغاء</button>
+      <button class="btn-nav primary" onclick="confirmRename()">✅ حفظ التعديل</button>
+    </div>
+  </div>
+</div>
+<div class="modal-overlay" id="modal-confirm">
+  <div class="modal-box" style="max-width:400px">
+    <div class="modal-head"><h3>⚠️ تأكيد الحذف</h3><button class="modal-close" onclick="closeModal('modal-confirm')">✕</button></div>
+    <div class="modal-body"><p class="confirm-msg" id="confirm-msg">هل أنت متأكد من حذف هذا البرنامج؟</p></div>
+    <div class="modal-footer">
+      <button class="btn-nav" onclick="closeModal('modal-confirm')">إلغاء</button>
+      <button class="btn-nav" style="background:#EF4444;color:#fff;border-color:#EF4444" onclick="confirmDelete()">🗑 حذف نهائي</button>
+    </div>
+  </div>
+</div>
+<div class="modal-overlay" id="modal-import">
+  <div class="modal-box" style="max-width:480px">
+    <div class="modal-head"><h3>📥 استيراد ملف JSON</h3><button class="modal-close" onclick="closeModal('modal-import')">✕</button></div>
+    <div class="modal-body">
+      <div class="import-drop" id="drop-zone" onclick="document.getElementById('file-input-json').click()" ondragover="handleDragOver(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event)">
+        <div class="drop-icon">📂</div>
+        <p>اسحب وأفلت ملف JSON هنا أو انقر لاختيار الملف<br><span style="font-size:11px;color:#aaa">يدعم استيراد برنامج واحد أو نسخة احتياطية شاملة لعدة برامج دفعة واحدة</span></p>
+      </div>
+      <input type="file" id="file-input-json" accept=".json" style="display:none" onchange="handleFileInput(event)">
+      <div id="import-preview" style="margin-top:1rem;display:none">
+        <div style="background:var(--green-light);border-radius:8px;padding:.75rem 1rem;font-size:13px;color:var(--green-dark)">
+          <strong>✅ ملف جاهز للاستيراد:</strong>
+          <div id="import-preview-name" style="margin-top:4px;font-weight:700"></div>
+        </div>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn-nav" onclick="closeModal('modal-import')">إلغاء</button>
+      <button class="btn-nav primary" id="btn-do-import" onclick="doImport()" disabled style="opacity:.5">📥 استيراد</button>
+    </div>
+  </div>
+</div>
+<div class="modal-overlay" id="modal-word">
+  <div class="modal-box" style="max-width:440px">
+    <div class="modal-head"><h3>📝 تصدير بصيغة Word</h3><button class="modal-close" onclick="closeModal('modal-word')">✕</button></div>
+    <div class="modal-body">
+      <p style="font-size:13.5px;color:var(--muted);line-height:1.7;margin-bottom:1rem">سيتم توليد ملف <strong>HTML منسق</strong> جاهز للفتح في Microsoft Word أو LibreOffice Writer والتحرير والطباعة.</p>
+      <div style="background:var(--blue-light);border-radius:8px;padding:.75rem 1rem;font-size:13px;color:var(--blue-dark)">
+        <strong>📌 طريقة الاستخدام:</strong><br>
+        1. انقر "توليد الملف" لتنزيله<br>
+        2. افتحه في Word أو LibreOffice<br>
+        3. اختر حفظ باسم ← صيغة .docx
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn-nav" onclick="closeModal('modal-word')">إلغاء</button>
+      <button class="btn-nav primary" onclick="exportWord()">📝 توليد ملف Word</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-search">
+  <div class="modal-box" style="max-width:520px">
+    <div class="modal-head"><h3>🔍 بحث سريع عن حقل</h3><button class="modal-close" onclick="closeModal('modal-search')">✕</button></div>
+    <div class="modal-body">
+      <input class="rename-input" id="search-input" type="text" placeholder="اكتب اسم الحقل أو كلمة مفتاحية... (مثال: هاتف، ميزانية، مدير)" oninput="runFieldSearch()">
+      <div class="search-results" id="search-results"></div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn-nav" onclick="closeModal('modal-search')">إغلاق</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-audit">
+  <div class="modal-box" style="max-width:560px">
+    <div class="modal-head"><h3>📜 سجل النشاط والتعديلات</h3><button class="modal-close" onclick="closeModal('modal-audit')">✕</button></div>
+    <div class="modal-body"><div id="audit-list-container"></div></div>
+    <div class="modal-footer">
+      <button class="btn-nav" style="border-color:#EF4444;color:#EF4444" onclick="clearAuditLog()">🗑 مسح السجل</button>
+      <button class="btn-nav primary" onclick="closeModal('modal-audit')">إغلاق</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-diff">
+  <div class="modal-box" style="max-width:640px">
+    <div class="modal-head"><h3>🔍 مقارنة: البرنامج المحفوظ ↔ النموذج الحالي</h3><button class="modal-close" onclick="closeModal('modal-diff')">✕</button></div>
+    <div class="modal-body"><div id="diff-list-container"></div></div>
+    <div class="modal-footer">
+      <button class="btn-nav primary" onclick="closeModal('modal-diff')">إغلاق</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-tour">
+  <div class="modal-box" style="max-width:480px">
+    <div class="modal-head"><h3 id="tour-title">👋 جولة تعريفية</h3><button class="modal-close" onclick="closeModal('modal-tour')">✕</button></div>
+    <div class="modal-body">
+      <div class="tour-step-badge" id="tour-step-badge">الخطوة 1 من 6</div>
+      <div class="tour-icon" id="tour-icon">📋</div>
+      <div class="tour-text" id="tour-text"></div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn-nav" onclick="skipTour()">تخطّي الجولة</button>
+      <button class="btn-nav" id="tour-prev-btn" onclick="tourStep(-1)">→ السابق</button>
+      <button class="btn-nav primary" id="tour-next-btn" onclick="tourStep(1)">التالي ←</button>
+    </div>
+  </div>
+</div>

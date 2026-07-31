@@ -1,0 +1,66 @@
+JS LOAD ORDER (must be preserved exactly when rebuilding):
+
+src/scripts/core/security.js  (lines 1656-1669, 14 lines)
+    escHTML() sanitizer — prevents stored XSS in exports
+src/scripts/core/storage.js  (lines 1670-1692, 23 lines)
+    Safe localStorage shim (works even if storage is blocked)
+src/scripts/core/navigation.js  (lines 1693-1717, 25 lines)
+    Step navigation: goStep(), TOTAL, checkbox toggle
+src/scripts/sections/dynamic-tables.js  (lines 1718-1780, 63 lines)
+    Generic addRow/delRow + budget row helpers + calcTotal()
+src/scripts/core/local-cache.js  (lines 1781-1811, 31 lines)
+    saveLocal/loadLocal + showToast()
+src/scripts/export/doc-helpers.js  (lines 1812-1844, 33 lines)
+    v()/getChecked()/tableToHTML() value-rendering helpers
+src/scripts/export/export-doc.js  (lines 1845-2233, 389 lines)
+    exportDoc(): builds & downloads the official HTML document
+src/scripts/records/records-manager.js  (lines 2234-2576, 343 lines)
+    Saved-programs library: snapshot/save/load/edit/delete/import/export
+src/scripts/export/export-word.js  (lines 2577-2779, 203 lines)
+    exportWord(): builds & downloads the .doc file
+src/scripts/core/api-key.js  (lines 2780-2880, 101 lines)
+    Optional Claude-API-key panel wiring (legacy/unused UI)
+src/scripts/ai-assistant/knowledge-base.js  (lines 2881-3041, 161 lines)
+    Offline knowledge base data (definitions, objectives, activities, FAQ)
+src/scripts/ai-assistant/chat-engine.js  (lines 3042-3314, 273 lines)
+    Offline response engine + chat panel UI
+src/scripts/sections/extra-tables.js  (lines 3315-3416, 102 lines)
+    Row-adders for sec-6/8/9 extra tables + ratio d'encadrement
+src/scripts/dashboard/dashboard-core.js  (lines 3417-3776, 360 lines)
+    Palette, data helpers, SVG chart builders, stats, renderDashboard, print/export
+src/scripts/features/validation.js  (lines 3777-3863, 87 lines)
+    Required-field validation + date/capacity hints + export guards
+src/scripts/dashboard/dashboard-alerts.js  (lines 3864-3898, 35 lines)
+    Smart alert rules shown at the top of the dashboard
+src/scripts/features/section-progress.js  (lines 3899-3949, 51 lines)
+    Per-section completion progress bars + debounce()
+src/scripts/features/autosave.js  (lines 3950-3973, 24 lines)
+    Periodic autosave (2 min) + restore
+src/scripts/dashboard/season-comparison.js  (lines 3974-4019, 46 lines)
+    Grouped bar chart: previous vs current season
+src/scripts/features/quick-search.js  (lines 4020-4073, 54 lines)
+    Ctrl+K field search
+src/scripts/export/export-pdf.js  (lines 4074-4096, 23 lines)
+    Print-to-PDF helpers for the doc & dashboard
+src/scripts/features/lock-mode.js  (lines 4097-4128, 32 lines)
+    Final lock/unlock of the whole form
+src/scripts/records/audit-log.js  (lines 4129-4167, 39 lines)
+    Activity/audit trail log + viewer
+src/scripts/records/diff-compare.js  (lines 4168-4215, 48 lines)
+    Compare a saved record with the live form
+src/scripts/records/backup-reminder.js  (lines 4216-4237, 22 lines)
+    Reminder banner to export a full backup
+src/scripts/dashboard/verification.js  (lines 4238-4279, 42 lines)
+    Document version counter + verification code + identicon
+src/scripts/dashboard/chart-png-export.js  (lines 4280-4338, 59 lines)
+    Per-chart PNG export
+src/scripts/dashboard/quality-score.js  (lines 4339-4390, 52 lines)
+    Overall 0-100 quality score gauge
+src/scripts/dashboard/timeline-chart.js  (lines 4391-4424, 34 lines)
+    Timeline chart for national/religious occasions
+src/scripts/features/onboarding-tour.js  (lines 4425-4463, 39 lines)
+    6-step guided tour
+src/scripts/features/demo-data.js  (lines 4464-4504, 41 lines)
+    Fill the form with sample training data
+src/scripts/core/init.js  (lines 4505-4558, 54 lines)
+    DOMContentLoaded + window.onload bootstrapping

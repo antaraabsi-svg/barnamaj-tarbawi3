@@ -1,0 +1,88 @@
+  <div class="section" id="sec-9">
+    <div class="sec-head" style="background:var(--purple-light)">
+      <h2 style="color:#3C3489">الجزء الخامس — التقييم والملاحظات والتوقيعات</h2>
+      <span class="sec-badge" style="background:var(--purple);color:#fff">إلزامي</span>
+    </div>
+    <div class="sec-body">
+
+      <div class="sub-title">أنواع التقييم المعتمدة وآلياتها</div>
+      <div class="form-grid">
+        <div class="field"><label>أدوات التقييم القبلي — قبل الانطلاق</label><textarea id="eval_pre" placeholder="استبيانات أولية، مقابلات مع الشباب والمؤطرين، تحليل الموارد المتاحة قبل بداية الموسم..."></textarea></div>
+        <div class="field"><label>أدوات التقييم المرحلي — أثناء التنفيذ</label><textarea id="eval_form" placeholder="ملاحظات يومية للمؤطرين، تقارير أسبوعية وشهرية، استبيانات قصيرة بعد كل نشاط..."></textarea></div>
+        <div class="field form-full"><label>أدوات التقييم النهائي — في الختام</label><textarea id="eval_post" placeholder="استبيانات شاملة للشباب والمؤطرين، تقارير ختامية، مقارنة النتائج بالأهداف المحددة، دراسات الحالة..."></textarea></div>
+      </div>
+
+      <div class="divider"></div>
+      <div class="sub-title">المؤشرات الكمية للتقييم</div>
+      <div class="form-grid-3">
+        <div class="field"><label>عدد الشباب المشاركين المتوقع</label><input type="number" id="ind_participants" placeholder="0"></div>
+        <div class="field"><label>عدد الأنشطة الدائمة المبرمجة</label><input type="number" id="ind_activites_perm" placeholder="0"></div>
+        <div class="field"><label>عدد الأنشطة المؤقتة المبرمجة</label><input type="number" id="ind_activites_temp" placeholder="0"></div>
+        <div class="field"><label>عدد الشراكات الجمعوية</label><input type="number" id="ind_partenariats" placeholder="0"></div>
+        <div class="field"><label>عدد التظاهرات والمسابقات</label><input type="number" id="ind_evenements" placeholder="0"></div>
+        <div class="field"><label>عدد برامج التوعية المبرمجة</label><input type="number" id="ind_sensibilisation" placeholder="0"></div>
+        <div class="field"><label>عدد المشاريع الشبابية المدعومة</label><input type="number" id="ind_projets" placeholder="0"></div>
+        <div class="field"><label>عدد الزوار للفعاليات المفتوحة</label><input type="number" id="ind_visiteurs" placeholder="0"></div>
+        <div class="field"><label>نسبة الحضور المتوقعة في الورشات</label><input type="text" id="ind_presence" placeholder="مثال: 80%"></div>
+      </div>
+
+      <div class="divider"></div>
+      <div class="sub-title">المؤشرات النوعية للتقييم</div>
+      <div class="field"><label>آلية قياس رضا الشباب عن الأنشطة</label><textarea id="qual_satisfaction" placeholder="استبيانات الرضا، الجلسات الحوارية، ملاحظة التفاعل أثناء الأنشطة..."></textarea></div>
+      <div class="field"><label>آلية قياس تغيّر السلوكيات نحو الإيجابية</label><textarea id="qual_comportement" placeholder="ملاحظات المشرفين، استبيانات قبلية وبعدية، متابعة المنخرطين..."></textarea></div>
+      <div class="field"><label>آلية تقييم اكتساب المهارات الجديدة</label><textarea id="qual_competences" placeholder="اختبارات عملية، معارض إنتاجات الشباب، ملاحظة ميدانية مباشرة..."></textarea></div>
+
+      <div class="divider"></div>
+      <div class="sub-title">ملاحظات عامة حول البرنامج التربوي</div>
+      <div class="field"><label>الصعوبات والعراقيل التي تواجه تنفيذ البرنامج</label>
+        <textarea id="difficultes" rows="4" placeholder="صِف الصعوبات والعراقيل التي تواجه المؤسسة في تنفيذ برنامجها التربوي..."></textarea>
+      </div>
+      <div class="field"><label>التقدير العام لظروف تسيير المؤسسة</label>
+        <select id="appreciation"><option>جيد جداً</option><option>جيد</option><option>متوسط</option><option>غير كافٍ</option></select>
+      </div>
+      <div class="field"><label>الاقتراحات والتوصيات لترقية النشاطات واستعمال المؤسسة</label>
+        <textarea id="recommandations" rows="4" placeholder="اقتراحاتك وتوصياتك لتحسين البرنامج التربوي وترقية النشاطات في الموسم القادم..."></textarea>
+      </div>
+
+      <div class="divider"></div>
+      <div class="sub-title">بيانات التوقيع والمصادقة</div>
+      <div class="form-grid">
+        <div class="field"><label>مكان التحرير</label><input type="text" id="lieu_sign" placeholder="مثال: البليدة"></div>
+        <div class="field"><label>تاريخ التحرير</label><input type="date" id="date_sign"></div>
+        <div class="field"><label>اسم ولقب مدير الديوان</label><input type="text" id="dir_odej" placeholder="اسم مدير ديوان مؤسسات الشباب"></div>
+        <div class="field"><label>اسم ولقب المفتش المنسق</label><input type="text" id="inspecteur" placeholder="اسم المفتش المنسق"></div>
+      
+
+      <!-- ── جدول مقارنة الأهداف المحققة ── -->
+      <div class="field-section-title" style="background:#185FA5;color:#fff;padding:6px 14px;font-size:13.5px;font-weight:800;border-radius:4px;margin:16px 0 10px">جدول 4 — مقارنة الأهداف المسطَّرة بالنتائج المحققة (للتقييم النهائي)</div>
+      <div class="table-wrapper">
+        <table class="dyn-table" id="table-comparaison">
+          <thead><tr><th>#</th><th>الهدف المسطَّر</th><th>المؤشر المعتمد</th><th>النتيجة المستهدفة</th><th>النتيجة المحققة فعلاً</th><th>نسبة التحقق %</th><th>الملاحظات والتفسير</th><th></th></tr></thead>
+          <tbody id="tbody-comparaison">
+            <tr><td>1</td><td><input type="text" placeholder="الهدف الأول..."></td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td><td><input type="number" min="0" max="100" style="width:60px">%</td><td><input type="text"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+            <tr><td>2</td><td><input type="text" placeholder="الهدف الثاني..."></td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td><td><input type="number" min="0" max="100" style="width:60px">%</td><td><input type="text"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <button class="btn-add-row" onclick="addComparaisonRow()">+ إضافة هدف للمقارنة</button>
+
+      <!-- ── ملخص التقرير النهائي ── -->
+      <div class="field-section-title" style="background:#534AB7;color:#fff;padding:6px 14px;font-size:13.5px;font-weight:800;border-radius:4px;margin:16px 0 10px">جدول 5 — ملخص إحصائي لمتابعة المشاريع البيداغوجية للمنشطين</div>
+      <div class="table-wrapper">
+        <table class="dyn-table" id="table-suivi-proj">
+          <thead><tr><th>#</th><th>اسم المنشط</th><th>عنوان المشروع البيداغوجي</th><th>حالة التنفيذ</th><th>عدد المستفيدين</th><th>الأنشطة المنجزة</th><th>التقييم الإجمالي</th><th></th></tr></thead>
+          <tbody id="tbody-suivi-proj">
+            <tr><td>1</td><td><input type="text"></td><td><input type="text"></td><td><select><option>جاري التنفيذ</option><option>منجز بالكامل</option><option>منجز جزئياً</option><option>لم يُنجز</option></select></td><td><input type="number"></td><td><input type="number"></td><td><select><option>ممتاز</option><option>جيد جداً</option><option>جيد</option><option>متوسط</option><option>ضعيف</option></select></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <button class="btn-add-row" onclick="addSuiviProjRow()">+ إضافة مشروع</button></div>
+
+      <div class="btn-toolbar">
+        <button class="btn-nav" onclick="goStep(8)">→ السابق</button>
+        <button class="btn-nav" onclick="goStep(10)" style="border-color:#534AB7;color:#534AB7">📊 لوحة الإحصائيات ←</button>
+        <button class="btn-nav primary" onclick="exportDoc()">📄 توليد الوثيقة الرسمية</button>
+      </div>
+    </div>
+  </div>
+

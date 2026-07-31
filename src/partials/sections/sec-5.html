@@ -1,0 +1,92 @@
+  <div class="section" id="sec-5">
+    <div class="sec-head" style="background:var(--amber-light)">
+      <h2 style="color:#633806">الجزء الثالث — المحور الأول: الأنشطة والخدمات المبرمجة للموسم الجديد</h2>
+      <span class="sec-badge" style="background:var(--amber);color:#fff">إلزامي</span>
+    </div>
+    <div class="sec-body">
+
+      <div class="sub-title">أ — الأنشطة الدائمة (طبقاً للمدونة المعتمدة)</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-perm">
+        <thead><tr><th>#</th><th>رقم الميدان</th><th>رقم النادي</th><th>اسم النادي</th><th>توقيت النشاط</th><th>شروط الانخراط</th><th>حقوق الانخراط (دج)</th><th></th></tr></thead>
+        <tbody id="tbody-perm"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-perm',['','','','','',''])">+ إضافة نشاط دائم</button>
+
+      <div class="divider"></div>
+      <div class="sub-title">ب — الأنشطة المؤقتة والحرة والترفيه والهواء الطلق</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-temp">
+        <thead><tr><th>#</th><th>تسمية النشاط</th><th>الفترة الزمنية</th><th>التاريخ المتوقع</th><th>شروط الاستفادة</th><th>مبلغ المشاركة (دج)</th><th></th></tr></thead>
+        <tbody id="tbody-temp"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-temp',['','','','',''])">+ إضافة نشاط مؤقت</button>
+
+      <div class="divider"></div>
+      <div class="sub-title">ج — رزنامة نشاطات الإعلام والاتصال والاستقبال</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-info">
+        <thead><tr><th>#</th><th>نوع العملية</th><th>الفترة الزمنية</th><th>التاريخ المتوقع</th><th>أهداف العملية</th><th>الفئة المستهدفة</th><th></th></tr></thead>
+        <tbody id="tbody-info"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-info',['','','','',''])">+ إضافة عملية إعلامية</button>
+
+      <div class="divider"></div>
+      <div class="sub-title">د — رزنامة خلية الإصغاء ووقاية صحة الشباب</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-ecoute">
+        <thead><tr><th>#</th><th>نوع العملية</th><th>الفترة الزمنية</th><th>التاريخ المتوقع</th><th>أهداف العملية</th><th>الفئة المستهدفة</th><th></th></tr></thead>
+        <tbody id="tbody-ecoute"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-ecoute',['','','','',''])">+ إضافة عملية إصغاء</button>
+
+      <div class="divider"></div>
+      <div class="sub-title">هـ — رزنامة برنامج الرحلات والتبادلات</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-voyages">
+        <thead><tr><th>#</th><th>نوع العملية</th><th>المكان</th><th>الفترة الزمنية</th><th>أهداف العملية</th><th>الفئة المستهدفة</th><th></th></tr></thead>
+        <tbody id="tbody-voyages"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-voyages',['','','','',''])">+ إضافة رحلة</button>
+
+      <div class="divider"></div>
+      <div class="sub-title">و — رزنامة النشاطات الرياضية والتسلية</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-sport">
+        <thead><tr><th>#</th><th>نوع العملية</th><th>الفترة الزمنية</th><th>التاريخ المتوقع</th><th>أهداف العملية</th><th>الفئة المستهدفة</th><th></th></tr></thead>
+        <tbody id="tbody-sport"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-sport',['','','','',''])">+ إضافة نشاط رياضي</button>
+
+      <div class="divider"></div>
+      <div class="sub-title">ي — الاستعدادات للمشاركة في الفعاليات والمسابقات الشبابية</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-compet">
+        <thead><tr><th>#</th><th>الفعالية</th><th>الفترة الزمنية</th><th>التاريخ المتوقع</th><th>أهداف العملية</th><th>الفئة المستهدفة</th><th></th></tr></thead>
+        <tbody id="tbody-compet"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-compet',['','','','',''])">+ إضافة مسابقة</button>
+
+      <div class="divider"></div>
+      <div class="sub-title">ك — برنامج الاحتفال بالأعياد الوطنية والدينية والعالمية</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-fetes">
+        <thead><tr><th>#</th><th>المناسبة</th><th>التاريخ</th><th>العمليات المقترحة</th><th>أهداف العملية</th><th>الفئة المستهدفة</th><th></th></tr></thead>
+        <tbody id="tbody-fetes"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-fetes',['','','','',''])">+ إضافة مناسبة</button>
+
+      <div class="divider"></div>
+      <div class="sub-title">م — الأنشطة المؤطَّرة من طرف الحركة الجمعوية (تعاقد)</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-conv">
+        <thead><tr><th>#</th><th>نوع النشاط</th><th>الجمعية المؤطِّرة</th><th>طابع الجمعية</th><th>المؤهلات المطلوبة</th><th>أسباب الشراكة</th><th></th></tr></thead>
+        <tbody id="tbody-conv"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-conv',['','','','',''])">+ إضافة نشاط جمعوي</button>
+
+      <div class="divider"></div>
+      <div class="sub-title">ن — الخدمات المقدمة خارج الميزانية OHB (طبقاً للقرار المؤرخ في 29 مارس 2022)</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-ohb">
+        <thead><tr><th>#</th><th>نوع الخدمة</th><th>شروط الاستفادة</th><th>الفضاءات المخصصة</th><th>سعر الخدمة (دج)</th><th>ملاحظات</th><th></th></tr></thead>
+        <tbody id="tbody-ohb"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-ohb',['','','','',''])">+ إضافة خدمة OHB</button>
+
+      <div class="btn-toolbar">
+        <button class="btn-nav" onclick="goStep(4)">→ السابق</button>
+        <button class="btn-nav primary" onclick="goStep(6)">التالي ←</button>
+      </div>
+    </div>
+  </div>

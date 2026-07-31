@@ -1,0 +1,119 @@
+  <div class="section" id="sec-1">
+    <div class="sec-head" style="background:var(--blue-light)">
+      <h2 style="color:var(--blue-dark)">الجزء الثاني — التعريف بالمؤسسة (المحور الأول)</h2>
+      <span class="sec-badge" style="background:var(--blue);color:#fff">إلزامي</span>
+    </div>
+    <div class="sec-body">
+      <div class="sub-title">نوع المؤسسة</div>
+      <div class="field">
+        <label>اختر نوع المؤسسة</label>
+        <select id="type_institution">
+          <option value="">-- اختر --</option>
+          <option>دار الشباب</option><option>بيت الشباب</option><option>مخيم الشباب</option>
+          <option>مركب رياضي جواري</option><option>قاعة متعددة النشاطات</option>
+          <option>مركز ترفيهي علمي</option><option>أخرى</option>
+        </select>
+      </div>
+
+      <div class="divider"></div>
+      <div class="sub-title">بيانات التعريف الأساسية</div>
+      <div class="form-grid">
+        <div class="field"><label>اسم المؤسسة</label><input type="text" id="nom_inst" placeholder="الاسم الكامل للمؤسسة"></div>
+        <div class="field"><label>رقم الهاتف</label><input type="tel" id="tel_inst" placeholder="0xx xx xx xx xx"></div>
+        <div class="field"><label>البلدية</label><input type="text" id="commune" placeholder="البلدية"></div>
+        <div class="field"><label>الدائرة الإدارية</label><input type="text" id="daira" placeholder="الدائرة"></div>
+        <div class="field form-full"><label>العنوان الكامل</label><input type="text" id="adresse" placeholder="رقم، شارع، حي..."></div>
+        <div class="field"><label>رقم الفاكس</label><input type="text" id="fax" placeholder="رقم الفاكس"></div>
+        <div class="field"><label>البريد الإلكتروني</label><input type="email" id="email_inst" placeholder="example@odej.dz"></div>
+        <div class="field"><label>صفحة الفيسبوك / الموقع</label><input type="text" id="facebook" placeholder="رابط الصفحة"></div>
+      </div>
+
+      <div class="divider"></div>
+      <div class="sub-title">وصف البنايات والهياكل</div>
+      <div class="form-grid">
+        <div class="field"><label>المساحة الكلية (م²)</label><input type="number" id="surface_totale" placeholder="0"></div>
+        <div class="field"><label>المساحة المبنية (م²)</label><input type="number" id="surface_batie" placeholder="0"></div>
+        <div class="field"><label>نوع البناء</label>
+          <select id="type_construction"><option value="">-- اختر --</option><option>صلب</option><option>نصف جاهز</option><option>جاهز</option><option>أخرى</option></select>
+        </div>
+        <div class="field"><label>برنامج الإنجاز</label>
+          <select id="prog_realisation"><option value="">-- اختر --</option><option>برنامج القطاع</option><option>برنامج الولاية</option><option>برنامج بلدي</option></select>
+        </div>
+        <div class="field"><label>الملكية</label>
+          <select id="propriete"><option>قطاعية — ملحقة</option><option>قطاعية — غير ملحقة</option><option>غير قطاعية</option></select>
+        </div>
+        <div class="field"><label>تاريخ تسجيل المؤسسة</label><input type="date" id="date_enreg"></div>
+        <div class="field"><label>تاريخ التدشين</label><input type="date" id="date_inauguration"></div>
+        <div class="field"><label>تاريخ آخر ترميم</label><input type="date" id="date_renovation"></div>
+        <div class="field"><label>تاريخ الدخول حيز الخدمة</label><input type="date" id="date_service"></div>
+        <div class="field"><label>رقم وتاريخ الإلحاق</label><input type="text" id="ref_ilhaq" placeholder="الرقم والتاريخ والمرجع القانوني"></div>
+        <div class="field"><label>عدد القاعات</label><input type="number" id="nb_salles" placeholder="0"></div>
+        <div class="field"><label>عدد المكاتب</label><input type="number" id="nb_bureaux" placeholder="0"></div>
+        <div class="field"><label>قاعات العروض</label><input type="number" id="nb_salles_show" placeholder="0"></div>
+        <div class="field"><label>عدد الأسرة (الإيواء)</label><input type="number" id="nb_lits" placeholder="0"></div>
+        <div class="field"><label>المراحيض — العدد</label><input type="number" id="nb_wc" placeholder="0"></div>
+        <div class="field"><label>الفضاءات الرياضية</label>
+          <select id="espace_sport"><option>موجودة</option><option>غير موجودة</option></select>
+        </div>
+        <div class="field"><label>الملاعب</label>
+          <select id="terrains"><option>موجودة</option><option>غير موجودة</option></select>
+        </div>
+        <div class="field"><label>المساحات الخضراء</label>
+          <select id="espaces_verts"><option>موجودة</option><option>غير موجودة</option></select>
+        </div>
+        <div class="field"><label>ساحات التخييم</label>
+          <select id="camping"><option>موجودة ومستغلة</option><option>موجودة وغير مستغلة</option><option>غير موجودة</option></select>
+        </div>
+        <div class="field"><label>الإنترنت / Wifi</label>
+          <select id="wifi"><option>موجودة ومفعَّلة</option><option>موجودة وغير مفعَّلة</option><option>غير موجودة</option></select>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+      <div class="sub-title">المحيط الخارجي للمؤسسة</div>
+      <div class="form-grid">
+        <div class="field"><label>الوسط</label>
+          <select id="milieu"><option>حضري</option><option>ريفي</option><option>شبه حضري</option></select>
+        </div>
+        <div class="field"><label>القرب من المجمعات السكنية</label>
+          <select id="proche_cite"><option>نعم — قريبة</option><option>لا — بعيدة</option></select>
+        </div>
+        <div class="field"><label>المحيط المدرسي والجامعي</label><input type="text" id="milieu_scolaire" placeholder="مدارس، متوسطات، ثانويات، جامعة، مراكز تكوين..."></div>
+        <div class="field"><label>ملاحظات أخرى عن المحيط</label><input type="text" id="milieu_note" placeholder="مساجد، مراكز طفولة مسعفة، وسائل نقل، مناطق سياحية...">
+
+      <!-- ── الإطار القانوني المرجعي ── -->
+      <div class="field-section-title" style="background:#534AB7;color:#fff;padding:6px 14px;font-size:13.5px;font-weight:800;border-radius:4px;margin:16px 0 10px">الإطار القانوني والمرجعي للبرنامج التربوي</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>رقم وتاريخ مرسوم إنشاء المؤسسة</label>
+          <input type="text" id="ref_decret_inst" placeholder="رقم المرسوم وتاريخه">
+        </div>
+        <div class="form-group">
+          <label>رقم وتاريخ قرار المصادقة على البرنامج</label>
+          <input type="text" id="ref_approbation" placeholder="رقم وتاريخ القرار">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>تاريخ تقديم البرنامج للجنة البيداغوجية</label>
+          <input type="date" id="date_ljn_prog">
+        </div>
+        <div class="form-group">
+          <label>تاريخ إرسال البرنامج للديوان (ODEJ)</label>
+          <input type="date" id="date_envoi_odej">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>المراسيم والنصوص القانونية المرجعية</label>
+          <textarea id="textes_ref" rows="2" placeholder="المرسوم التنفيذي 07-10، قرار 29 مارس 2022..."></textarea>
+        </div>
+      </div></div>
+      </div>
+
+      <div class="btn-toolbar">
+        <button class="btn-nav" onclick="goStep(0)">→ السابق</button>
+        <button class="btn-nav primary" onclick="goStep(2)">التالي ←</button>
+      </div>
+    </div>
+  </div>

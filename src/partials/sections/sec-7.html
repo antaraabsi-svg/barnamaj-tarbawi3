@@ -1,0 +1,50 @@
+  <div class="section" id="sec-7">
+    <div class="sec-head" style="background:var(--amber-light)">
+      <h2 style="color:#633806">الجزء الثالث — المحور الثالث: الجمعيات الناشطة بالمؤسسة</h2>
+      <span class="sec-badge" style="background:var(--amber);color:#fff">إلزامي</span>
+    </div>
+    <div class="sec-body">
+
+      <div class="sub-title">الجمعيات المتعاقدة مع الديوان (التسيير الجزئي للنشاطات)</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-assoc-conv">
+        <thead><tr>
+          <th>#</th><th>تسمية الجمعية</th><th>رئيس الجمعية</th><th>طابع الجمعية</th>
+          <th>نوع النشاط</th><th>رقم الاعتماد وتاريخه</th><th>الهيئة المانحة للاعتماد</th>
+          <th>رقم الاتفاقية وتاريخها</th><th>النشاطات المتعاقد لتأطيرها</th>
+          <th>عدد المنخرطين (ذ/إ)</th><th>مؤهلات المنشطين</th><th></th>
+        </tr></thead>
+        <tbody id="tbody-assoc-conv"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-assoc-conv',['','','محلية|ولائية|ما بين الولايات|وطنية','','','','','','',''])">+ إضافة جمعية متعاقدة</button>
+
+      <div class="divider"></div>
+      <div class="sub-title">الجمعيات الناشطة داخل المؤسسة (غير المتعاقدة مع الديوان)</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-assoc-libre">
+        <thead><tr><th>#</th><th>اسم الجمعية</th><th>رقم/تاريخ الاعتماد</th><th>طابع الجمعية</th><th>رئيس الجمعية</th><th>نوع النشاط المؤطَّر</th><th></th></tr></thead>
+        <tbody id="tbody-assoc-libre"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-assoc-libre',['','','محلية|ولائية|وطنية','',''])">+ إضافة جمعية غير متعاقدة</button>
+
+      <div class="divider"></div>
+      <div class="sub-title">قائمة المكاتب والفضاءات والعتاد المستغَل من طرف الجمعيات</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-assoc-espace">
+        <thead><tr><th>#</th><th>اسم الجمعية</th><th>تعيين الفضاءات</th><th>تاريخ بداية الاستغلال</th><th>تعيين العتاد أو التجهيز</th><th>رقم الجرد</th><th></th></tr></thead>
+        <tbody id="tbody-assoc-espace"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-assoc-espace',['','','','',''])">+ إضافة فضاء مستغَل</button>
+
+      <div class="divider"></div>
+      <div class="sub-title">وضعية الفضاءات الرياضية واستعمال النوادي والجمعيات</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-assoc-sport">
+        <thead><tr><th>#</th><th>اسم الجمعية</th><th>النشاط الرياضي</th><th>تعيين الفضاءات</th><th>اسم ولقب المؤطِّر</th><th>عدد الحصص/الأسبوع</th><th></th></tr></thead>
+        <tbody id="tbody-assoc-sport"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-assoc-sport',['','','','',''])">+ إضافة نشاط رياضي للجمعية</button>
+
+      <div class="btn-toolbar">
+        <button class="btn-nav" onclick="goStep(6)">→ السابق</button>
+        <button class="btn-nav primary" onclick="goStep(8)">التالي ←</button>
+      </div>
+    </div>
+  </div>
+

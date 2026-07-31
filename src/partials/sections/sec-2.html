@@ -1,0 +1,136 @@
+  <div class="section" id="sec-2">
+    <div class="sec-head" style="background:var(--blue-light)">
+      <h2 style="color:var(--blue-dark)">الجزء الثاني — المحور الثاني: الإمكانيات البشرية</h2>
+      <span class="sec-badge" style="background:var(--blue);color:#fff">إلزامي</span>
+    </div>
+    <div class="sec-body">
+
+      <div class="sub-title">مدير المؤسسة</div>
+      <div class="form-grid">
+        <div class="field"><label>الاسم واللقب</label><input type="text" id="dir_nom" placeholder="الاسم الكامل"></div>
+        <div class="field"><label>الرتبة</label><input type="text" id="dir_grade" placeholder="الرتبة الوظيفية"></div>
+        <div class="field"><label>الدرجة</label><input type="text" id="dir_echelon" placeholder="الدرجة"></div>
+        <div class="field"><label>التعيين أو التكليف</label>
+          <select id="dir_type"><option>معيَّن</option><option>مكلَّف</option></select>
+        </div>
+        <div class="field"><label>تاريخ التعيين في الرتبة</label><input type="date" id="dir_date_grade"></div>
+        <div class="field"><label>تاريخ التعيين في المنصب العالي</label><input type="date" id="dir_date_poste"></div>
+        <div class="field"><label>رقم الهاتف</label><input type="tel" id="dir_tel" placeholder="0xx xx xx xx xx"></div>
+        <div class="field"><label>المستخدم</label>
+          <select id="dir_employeur"><option>ديوان مؤسسات الشباب (ODEJ)</option><option>مديرية الشباب والرياضة (DJS)</option></select>
+        </div>
+        <div class="field form-full"><label>البريد الإلكتروني</label><input type="email" id="dir_email" placeholder="directeur@email.com">
+
+      <!-- ── معلومات تعيين المدير الإضافية ── -->
+      <div class="form-row">
+        <div class="form-group">
+          <label>رقم ومرجع قرار تعيين المدير</label>
+          <input type="text" id="dir_ref_decision" placeholder="رقم القرار وتاريخه">
+        </div>
+        <div class="form-group">
+          <label>رقم ومرجع قرار تعيين الوكيل الفرعي</label>
+          <input type="text" id="vak_ref_decision" placeholder="رقم القرار وتاريخه">
+        </div>
+      </div></div>
+      </div>
+
+      <div class="divider"></div>
+      <div class="sub-title">الوكيل الفرعي للإيرادات والنفقات</div>
+      <div class="form-grid">
+        <div class="field"><label>الاسم واللقب</label><input type="text" id="vak_nom" placeholder="الاسم الكامل"></div>
+        <div class="field"><label>الرتبة</label><input type="text" id="vak_grade" placeholder="الرتبة الوظيفية"></div>
+        <div class="field"><label>التعيين أو التكليف</label>
+          <select id="vak_type"><option>معيَّن</option><option>مكلَّف</option></select>
+        </div>
+        <div class="field"><label>تاريخ التعيين في الرتبة</label><input type="date" id="vak_date"></div>
+        <div class="field"><label>رقم الهاتف</label><input type="tel" id="vak_tel"></div>
+        <div class="field"><label>البريد الإلكتروني</label><input type="email" id="vak_email"></div>
+      </div>
+
+      <div class="divider"></div>
+      <div class="sub-title">المندوب المحلي للشباب</div>
+      <div class="form-grid">
+        <div class="field"><label>الاسم واللقب</label><input type="text" id="del_nom" placeholder="الاسم الكامل"></div>
+        <div class="field"><label>الرتبة</label><input type="text" id="del_grade" placeholder="الرتبة الوظيفية"></div>
+        <div class="field"><label>التعيين أو التكليف</label>
+          <select id="del_type"><option>معيَّن</option><option>مكلَّف</option></select>
+        </div>
+        <div class="field"><label>تاريخ التعيين في المنصب</label><input type="date" id="del_date"></div>
+        <div class="field"><label>رقم الهاتف</label><input type="tel" id="del_tel"></div>
+        <div class="field"><label>البريد الإلكتروني</label><input type="email" id="del_email"></div>
+      </div>
+
+      <div class="divider"></div>
+      <div class="sub-title">وضعية المستخدمين حسب الرتب والأسلاك</div>
+      <div class="form-grid-3">
+        <div class="field"><label>الإطارات البيداغوجية — الإجمالي</label><input type="number" id="nb_ped_total" placeholder="0"></div>
+        <div class="field"><label>منهم: من المديرية</label><input type="number" id="nb_ped_djs" placeholder="0"></div>
+        <div class="field"><label>منهم: من الديوان</label><input type="number" id="nb_ped_odej" placeholder="0"></div>
+        <div class="field"><label>الأسلاك المشتركة — الإجمالي</label><input type="number" id="nb_comm_total" placeholder="0"></div>
+        <div class="field"><label>منهم: من المديرية</label><input type="number" id="nb_comm_djs" placeholder="0"></div>
+        <div class="field"><label>منهم: من الديوان</label><input type="number" id="nb_comm_odej" placeholder="0"></div>
+        <div class="field"><label>موظفو البلدية — الإجمالي</label><input type="number" id="nb_mun" placeholder="0"></div>
+        <div class="field"><label>منهم: منشطون</label><input type="number" id="nb_mun_anim" placeholder="0"></div>
+        <div class="field"><label>منهم: عمال آخرون</label><input type="number" id="nb_mun_autres" placeholder="0"></div>
+        <div class="field"><label>المتعاقدون مع الجمعية — الإجمالي</label><input type="number" id="nb_conv_total" placeholder="0"></div>
+        <div class="field"><label>منهم: منشطون</label><input type="number" id="nb_conv_anim" placeholder="0"></div>
+        <div class="field"><label>منهم: عمال آخرون</label><input type="number" id="nb_conv_autres" placeholder="0"></div>
+      </div>
+
+      <div class="divider"></div>
+      <div class="sub-title">جدول (أ) — الإطارات البيداغوجية</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-bida">
+        <thead><tr><th>#</th><th>الاسم واللقب</th><th>الرتبة</th><th>الوظيفة</th><th>المستخدم</th><th>ميدان النشاط</th><th>النشاط</th><th></th></tr></thead>
+        <tbody id="tbody-bida"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-bida',['','','','','',''])">+ إضافة إطار بيداغوجي</button>
+
+      <div class="divider"></div>
+      <div class="sub-title">جدول (ب) — التأطير الإداري ومستخدمو المصلحة</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-admin">
+        <thead><tr><th>#</th><th>الاسم واللقب</th><th>الرتبة</th><th>الوظيفة</th><th>المستخدم</th><th>المهام</th><th></th></tr></thead>
+        <tbody id="tbody-admin"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-admin',['','','','',''])">+ إضافة إطار إداري</button>
+
+      <div class="divider"></div>
+      <div class="sub-title">جدول (ج) — التأطير عن طريق التعاقد والتطوع</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-benv">
+        <thead><tr><th>#</th><th>الاسم واللقب</th><th>المؤهل</th><th>النوع</th><th>النشاط</th><th>المهام</th><th></th></tr></thead>
+        <tbody id="tbody-benv"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-benv',['','','متعاقد|متطوع','',''])">+ إضافة متعاقد أو متطوع</button>
+
+      <div class="divider"></div>
+      <div class="sub-title">جدول (د) — التأطير عن طريق الجمعيات الشريكة</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-assoc">
+        <thead><tr><th>#</th><th>الاسم واللقب</th><th>الجمعية</th><th>المؤهل</th><th>ميدان النشاط</th><th>الفئة العمرية</th><th></th></tr></thead>
+        <tbody id="tbody-assoc"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-assoc',['','','','',''])">+ إضافة ممثل جمعية</button>
+
+      <div class="divider"></div>
+      <div class="sub-title">تشكيلة اللجنة البيداغوجية</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-ljnbida">
+        <thead><tr><th>#</th><th>الاسم واللقب</th><th>الصفة / العضوية</th><th>رقم وتاريخ مقرر التعيين</th><th></th></tr></thead>
+        <tbody id="tbody-ljnbida">
+          <tr><td>1</td><td><input type="text" placeholder="اسم المدير"></td><td><input type="text" value="مدير المؤسسة"></td><td><input type="text" placeholder="المقرر والتاريخ"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+          <tr><td>2</td><td><input type="text" placeholder="الاسم"></td><td><input type="text" value="ممثل المستخدمين البيداغوجيين للتنشيط"></td><td><input type="text" placeholder="المقرر والتاريخ"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+          <tr><td>3</td><td><input type="text" placeholder="الاسم"></td><td><input type="text" value="ممثل عن كل جمعية شبابية تنشط بالمؤسسة"></td><td><input type="text" placeholder="المقرر والتاريخ"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+          <tr><td>4</td><td><input type="text" placeholder="الاسم"></td><td><input type="text" value="منشط منتخب من قِبَل نظرائه (1)"></td><td><input type="text" placeholder="المقرر والتاريخ"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+          <tr><td>5</td><td><input type="text" placeholder="الاسم"></td><td><input type="text" value="منشط منتخب من قِبَل نظرائه (2)"></td><td><input type="text" placeholder="المقرر والتاريخ"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+          <tr><td>6</td><td><input type="text" placeholder="الاسم"></td><td><input type="text" value="منخرط شاب منتخب من قِبَل نظرائه (1)"></td><td><input type="text" placeholder="المقرر والتاريخ"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+          <tr><td>7</td><td><input type="text" placeholder="الاسم"></td><td><input type="text" value="منخرط شاب منتخب من قِبَل نظرائه (2)"></td><td><input type="text" placeholder="المقرر والتاريخ"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+          <tr><td>8</td><td><input type="text" placeholder="الاسم"></td><td><input type="text" value="ممثل عن أولياء المنخرطين (1)"></td><td><input type="text" placeholder="المقرر والتاريخ"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+          <tr><td>9</td><td><input type="text" placeholder="الاسم"></td><td><input type="text" value="ممثل عن أولياء المنخرطين (2)"></td><td><input type="text" placeholder="المقرر والتاريخ"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+        </tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-ljnbida',['','',''])">+ إضافة عضو</button>
+
+      <div class="btn-toolbar">
+        <button class="btn-nav" onclick="goStep(1)">→ السابق</button>
+        <button class="btn-nav primary" onclick="goStep(3)">التالي ←</button>
+      </div>
+    </div>
+  </div>
+

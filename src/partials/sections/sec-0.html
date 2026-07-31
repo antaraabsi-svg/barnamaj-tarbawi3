@@ -1,0 +1,58 @@
+  <div class="section active" id="sec-0">
+    <div class="sec-head" style="background:var(--green-light)">
+      <h2 style="color:var(--green-dark)">الجزء الأول — الإطار العام للبرنامج التربوي</h2>
+      <span class="sec-badge" style="background:var(--green);color:#fff">إلزامي</span>
+    </div>
+    <div class="sec-body">
+      <div class="info-box">هذا الجزء يُحدِّد الرؤية العامة والأهداف والمحاور التربوية التي تُوجِّه عمل المؤسسة طوال الموسم النشطوي (سبتمبر — جوان).</div>
+
+      <div class="sub-title">الموسم النشطوي</div>
+      <div class="form-grid">
+        <div class="field"><label>سنة الموسم النشطوي</label><input type="text" id="saison" placeholder="مثال: 2025-2026"></div>
+        <div class="field"><label>تاريخ انطلاق البرنامج</label><input type="date" id="date_start"></div>
+      </div>
+
+      <div class="divider"></div>
+      <div class="sub-title">الهدف العام للمؤسسة</div>
+      <div class="field">
+        <label>صيغة الهدف العام</label>
+        <textarea id="objectif_general" placeholder="مثال: تعزيز الدور التربوي لمؤسسة الشباب من خلال أنشطة متنوعة تُكرِّس القيم وتُنمِّي المهارات وتُعزِّز روح المبادرة والانتماء الوطني لدى الشباب."></textarea>
+      </div>
+
+      <div class="divider"></div>
+      <div class="sub-title">الأهداف الخاصة — طويلة المدى (موسم كامل)</div>
+      <div class="field"><label>الهدف الأول</label><input type="text" id="obj_long1" placeholder="الهدف الأول طويل المدى..."></div>
+      <div class="field"><label>الهدف الثاني</label><input type="text" id="obj_long2" placeholder="الهدف الثاني طويل المدى..."></div>
+      <div class="field"><label>الهدف الثالث</label><input type="text" id="obj_long3" placeholder="الهدف الثالث طويل المدى..."></div>
+
+      <div class="divider"></div>
+      <div class="sub-title">الأهداف الخاصة — قصيرة المدى (ثلاثة أشهر)</div>
+      <div class="field"><label>الهدف الأول</label><input type="text" id="obj_short1" placeholder="الهدف الأول قصير المدى..."></div>
+      <div class="field"><label>الهدف الثاني</label><input type="text" id="obj_short2" placeholder="الهدف الثاني قصير المدى..."></div>
+      <div class="field"><label>الهدف الثالث</label><input type="text" id="obj_short3" placeholder="الهدف الثالث قصير المدى..."></div>
+
+      <div class="divider"></div>
+      <div class="sub-title">المحاور التربوية المعتمدة</div>
+      <div class="radio-group">
+        <label class="radio-item"><input type="checkbox" name="mahwar" value="القيم والمواطنة" checked onchange="toggleCheck(this)"> القيم والمواطنة</label>
+        <label class="radio-item"><input type="checkbox" name="mahwar" value="المهارات الحياتية" checked onchange="toggleCheck(this)"> المهارات الحياتية</label>
+        <label class="radio-item"><input type="checkbox" name="mahwar" value="التربية بالممارسة" checked onchange="toggleCheck(this)"> التربية بالممارسة</label>
+        <label class="radio-item"><input type="checkbox" name="mahwar" value="الإعلام الرقمي" checked onchange="toggleCheck(this)"> الإعلام الرقمي</label>
+        <label class="radio-item"><input type="checkbox" name="mahwar" value="البيئة والصحة" checked onchange="toggleCheck(this)"> البيئة والصحة</label>
+      </div>
+
+      <div class="divider"></div>
+      <div class="sub-title">الأهداف التربوية التفصيلية للمؤسسة</div>
+      <div class="field"><label>الإعلام وتوجيه الشباب</label><textarea id="obj_info" placeholder="تزويد الشباب بالمعلومات المتعلقة بالتشغيل والتكوين والتعليم، العمل على توجيههم ومساعدتهم على تجسيد طموحاتهم..."></textarea></div>
+      <div class="field"><label>تنشيط الشباب وتنمية قدراتهم</label><textarea id="obj_animation" placeholder="ترطيب الأنشطة المعتمدة بالمدونة، تطوير أنشطة الإعلام وأنظمة الاتصال الرقمية..."></textarea></div>
+      <div class="field"><label>تعزيز المواطنة والمشاركة المجتمعية</label><textarea id="obj_citoyennete" placeholder="المساهمة في التربية على المواطنة، تنشيط الفضاءات التعبيرية، تعزيز الشراكة مع المؤسسات التربوية..."></textarea></div>
+
+      <div class="divider"></div>
+      <div class="sub-title">آليات التنفيذ ومؤشرات النجاح</div>
+      <div class="field"><label>آليات التنفيذ</label><textarea id="aliyat" placeholder="برامج أسبوعية وشهرية تربوية، شراكة مع المجتمع المدني والمؤسسات التربوية، تكوين المؤطرين في الدورات المحلية والوطنية، تنظيم مسابقات وأيام مفتوحة ومنتديات شبابية..."></textarea></div>
+      <div class="field"><label>النتائج المنتظرة</label><textarea id="resultats" placeholder="شباب مسؤول ومنخرط وفاعل في محيطه، مؤسسات شبابية ذات جاذبية تربوية أكبر، تقوية الرابط بين الشباب ومؤسسات الدولة..."></textarea></div>
+
+      <div class="btn-toolbar"><span></span><button class="btn-nav primary" onclick="goStep(1)">التالي ←</button></div>
+    </div>
+  </div>
+

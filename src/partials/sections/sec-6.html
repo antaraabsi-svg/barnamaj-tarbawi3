@@ -1,0 +1,245 @@
+  <div class="section" id="sec-6">
+    <div class="sec-head" style="background:var(--amber-light)">
+      <h2 style="color:#633806">الجزء الثالث — المحور الثاني: التنظيم البيداغوجي</h2>
+      <span class="sec-badge" style="background:var(--amber);color:#fff">إلزامي</span>
+    </div>
+    <div class="sec-body">
+
+      <div class="sub-title">وضعية المشاريع البيداغوجية</div>
+      <div class="form-grid">
+        <div class="field"><label>عدد المشاريع البيداغوجية للمنشطين</label><input type="number" id="nb_proj_ped" placeholder="0"></div>
+        <div class="field"><label>الحالة</label><select id="etat_proj_ped"><option>مصادق عليها</option><option>غير مصادق عليها</option></select></div>
+      </div>
+
+      <div class="divider"></div>
+      <div class="sub-title">اللجنة البيداغوجية للمؤسسة</div>
+      <div class="form-grid">
+        <div class="field"><label>وجود اللجنة</label><select id="ljn_exist"><option>موجودة</option><option>غير موجودة</option></select></div>
+        <div class="field"><label>مدى فعالية اللجنة</label><select id="ljn_active"><option>فعّالة</option><option>غير فعّالة</option></select></div>
+        <div class="field"><label>تاريخ محضر التنصيب</label><input type="date" id="ljn_date"></div>
+        <div class="field"><label>رقم وتاريخ مقرر الإنشاء</label><input type="text" id="ljn_ref" placeholder="الرقم والتاريخ"></div>
+        <div class="field form-full"><label>أسباب عدم تفعيل اللجنة (إن وُجدت)</label><input type="text" id="ljn_reasons" placeholder="أسباب عدم الفعالية إن وُجدت..."></div>
+      </div>
+
+      <div class="divider"></div>
+      <div class="sub-title">نقطة إعلام الشباب PIJ (استقبال وتوجيه — إعلام رقمي)</div>
+      <div class="form-grid">
+        <div class="field"><label>وجود نقطة الإعلام</label><select id="pij_exist"><option>موجودة</option><option>غير موجودة</option></select></div>
+        <div class="field"><label>خلية الاستقبال والتوجيه — القائمون</label><input type="text" id="pij_accueil" placeholder="الأسماء والمؤهلات"></div>
+        <div class="field"><label>خلية تنظيم التظاهرات — القائمون</label><input type="text" id="pij_events" placeholder="الأسماء والمؤهلات"></div>
+        <div class="field"><label>خلية الإعلام السمعي البصري الرقمي</label><input type="text" id="pij_media" placeholder="الأسماء والمؤهلات"></div>
+        <div class="field"><label>تنظيم التظاهرات والفعاليات</label><select id="pij_act1"><option>مفعَّل</option><option>غير مفعَّل</option></select></div>
+        <div class="field"><label>تحيين وإثراء المعطيات</label><select id="pij_act2"><option>مفعَّل</option><option>غير مفعَّل</option></select></div>
+        <div class="field"><label>الترويج لنشاطات المؤسسة</label><select id="pij_act3"><option>مفعَّل</option><option>غير مفعَّل</option></select></div>
+        <div class="field"><label>إنجاز الدعائم الإعلامية</label><select id="pij_act4"><option>مفعَّل</option><option>غير مفعَّل</option></select></div>
+      </div>
+
+      <div class="divider"></div>
+      <div class="sub-title">خلية الإصغاء ووقاية صحة الشباب (محاربة الآفات الاجتماعية)</div>
+      <div class="form-grid">
+        <div class="field"><label>وجود الخلية</label><select id="cel_exist"><option>موجودة</option><option>غير موجودة</option></select></div>
+        <div class="field"><label>أسماء القائمين والمكلفين / مؤهلاتهم</label><input type="text" id="cel_membres" placeholder="الأسماء والمؤهلات"></div>
+        <div class="field"><label>الأيام التحسيسية والتظاهرات</label><select id="cel_act"><option>مفعَّلة</option><option>غير مفعَّلة</option></select></div>
+        <div class="field"><label>العدد المبرمج للأيام التحسيسية</label><input type="number" id="cel_nb" placeholder="0"></div>
+        <div class="field"><label>إنجاز الدعائم الإعلامية لصحة الشباب</label><select id="cel_dex"><option>مفعَّلة</option><option>غير مفعَّلة</option></select></div>
+        <div class="field"><label>عدد الدعائم المبرمجة</label><input type="number" id="cel_dex_nb" placeholder="0"></div>
+        <div class="field"><label>تشخيص الحالات المختلفة</label><select id="cel_diag"><option>مفعَّل</option><option>غير مفعَّل</option></select></div>
+        <div class="field"><label>عدد الحالات المشخَّصة</label><input type="number" id="cel_diag_nb" placeholder="0"></div>
+      </div>
+
+      <div class="divider"></div>
+      <div class="sub-title">نوادي الشباب (Clubs)</div>
+      <div class="form-grid">
+        <div class="field"><label>وجود النوادي</label><select id="clubs_exist"><option>موجودة</option><option>غير موجودة</option></select></div>
+        <div class="field"><label>العدد المبرمج</label><input type="number" id="clubs_nb" placeholder="0"></div>
+        <div class="field"><label>تسمية النوادي</label><input type="text" id="clubs_noms" placeholder="رسم، موسيقى، مسرح، رياضة، برمجة..."></div>
+        <div class="field"><label>أوقات عمل المؤسسة</label><select id="horaires"><option>الفترة الصباحية والمسائية</option><option>الفترة الصباحية فقط</option><option>الفترة المسائية فقط</option><option>الفترة الليلية</option></select></div>
+        <div class="field"><label>عدد المنخرطين — إناث</label><input type="number" id="clubs_f" placeholder="0"></div>
+        <div class="field"><label>عدد المنخرطين — ذكور</label><input type="number" id="clubs_m" placeholder="0"></div>
+        <div class="field"><label>وضعية الاتفاقية مع الجمعيات</label><select id="clubs_conv"><option>موجودة</option><option>غير موجودة</option></select></div>
+        <div class="field"><label>عدد الاتفاقيات</label><input type="number" id="clubs_conv_nb" placeholder="0"></div>
+      </div>
+
+      <div class="divider"></div>
+      <div class="sub-title">جلسات الحوار والاستماع إلى الشباب</div>
+      <div class="form-grid">
+        <div class="field"><label>وجود جلسات الحوار</label><select id="dialogue_exist"><option>موجودة</option><option>غير موجودة</option></select></div>
+        <div class="field"><label>عدد الجلسات المتوقعة</label><input type="number" id="dialogue_nb" placeholder="0"></div>
+      
+
+      <!-- ── نسبة التأطير وبرنامج التكوين ── -->
+      <div class="field-section-title" style="background:#185FA5;color:#fff;padding:6px 14px;font-size:13.5px;font-weight:800;border-radius:4px;margin:16px 0 10px">نسبة التأطير وبرنامج التكوين والرسكلة</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>إجمالي المنخرطين المتوقع</label>
+          <input type="number" id="total_expected" placeholder="عدد">
+        </div>
+        <div class="form-group">
+          <label>إجمالي المؤطرين الفعليين</label>
+          <input type="number" id="total_encadrants" placeholder="عدد">
+        </div>
+        <div class="form-group">
+          <label>نسبة التأطير (مؤطر / منخرط)</label>
+          <input type="text" id="ratio_encadrement" placeholder="1 / ..." readonly style="background:#f4f3ef">
+        </div>
+      </div>
+
+      <div class="field-section-title" style="background:#534AB7;color:#fff;padding:5px 12px;font-size:13px;font-weight:700;border-radius:4px;margin:12px 0 8px">جدول برنامج التكوين والرسكلة للمؤطرين</div>
+      <div class="table-wrapper">
+        <table class="dyn-table" id="table-formation">
+          <thead><tr><th>#</th><th>اسم المؤطر</th><th>نوع التكوين / الرسكلة</th><th>الجهة المنظمة</th><th>التاريخ المتوقع</th><th>الهدف من التكوين</th><th></th></tr></thead>
+          <tbody id="tbody-formation">
+            <tr><td>1</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td><td><input type="text"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <button class="btn-add-row" onclick="addFormationRow()">+ إضافة تكوين</button>
+
+      <!-- ── المحيط الخارجي والأمن ── -->
+      <div class="field-section-title" style="background:#BA7517;color:#fff;padding:6px 14px;font-size:13.5px;font-weight:800;border-radius:4px;margin:16px 0 10px">المحيط الخارجي وأمن المؤسسة</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>حالة التسييج والأمن الخارجي</label>
+          <select id="securite_ext">
+            <option value="">-- اختر --</option>
+            <option>جيد — مسيَّج بالكامل</option>
+            <option>متوسط — تسييج جزئي</option>
+            <option>رديء — يحتاج تدخلاً</option>
+            <option>غير مسيَّج</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>وسائل النقل المتاحة للنشاطات</label>
+          <select id="transport_dispos">
+            <option value="">-- اختر --</option>
+            <option>حافلة خاصة بالمؤسسة</option>
+            <option>سيارة إدارية</option>
+            <option>تنسيق مع البلدية</option>
+            <option>لا توجد وسيلة نقل</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>مسالك الوصول ووضعية الأزقة</label>
+          <select id="acces_routes">
+            <option value="">-- اختر --</option>
+            <option>ممتازة — مزفلتة بالكامل</option>
+            <option>جيدة</option>
+            <option>متوسطة</option>
+            <option>رديئة — تعيق الوصول</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>مدى قرب المؤسسة من المناطق السكنية</label>
+          <select id="proximite_hab">
+            <option value="">-- اختر --</option>
+            <option>وسط المدينة</option>
+            <option>حي سكني مكتظ</option>
+            <option>حي سكني متوسط</option>
+            <option>منطقة ريفية</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- ── الأختام والسجلات الإدارية ── -->
+      <div class="field-section-title" style="background:#534AB7;color:#fff;padding:5px 12px;font-size:13px;font-weight:700;border-radius:4px;margin:12px 0 8px">وضعية الأختام والسجلات الرسمية</div>
+      <div class="table-wrapper">
+        <table class="dyn-table" id="table-registres">
+          <thead><tr><th>#</th><th>نوع السجل / الختم</th><th>الحالة</th><th>تاريخ آخر تجديد</th><th>ملاحظات</th><th></th></tr></thead>
+          <tbody id="tbody-registres">
+            <tr><td>1</td><td><input type="text" value="سجل الانخراطات"></td><td><select><option>محدَّث</option><option>غير محدَّث</option><option>مفقود</option></select></td><td><input type="date"></td><td><input type="text"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+            <tr><td>2</td><td><input type="text" value="سجل الاجتماعات والمحاضر"></td><td><select><option>محدَّث</option><option>غير محدَّث</option><option>مفقود</option></select></td><td><input type="date"></td><td><input type="text"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+            <tr><td>3</td><td><input type="text" value="سجل الصندوق والمداخيل"></td><td><select><option>محدَّث</option><option>غير محدَّث</option><option>مفقود</option></select></td><td><input type="date"></td><td><input type="text"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+            <tr><td>4</td><td><input type="text" value="سجل الحضور اليومي للمستخدمين"></td><td><select><option>محدَّث</option><option>غير محدَّث</option><option>مفقود</option></select></td><td><input type="date"></td><td><input type="text"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+            <tr><td>5</td><td><input type="text" value="ختم المؤسسة الرسمي"></td><td><select><option>متوفر</option><option>مفقود</option><option>بصدد الاستخراج</option></select></td><td><input type="date"></td><td><input type="text"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <button class="btn-add-row" onclick="addRegistreRow()">+ إضافة سجل</button>
+
+      <!-- ── رزنامة الصيانة الدورية ── -->
+      <div class="field-section-title" style="background:#D85A30;color:#fff;padding:5px 12px;font-size:13px;font-weight:700;border-radius:4px;margin:12px 0 8px">رزنامة الصيانة الدورية المبرمجة</div>
+      <div class="table-wrapper">
+        <table class="dyn-table" id="table-maintenance">
+          <thead><tr><th>#</th><th>المرفق / الجهاز</th><th>نوع الصيانة</th><th>التكرار</th><th>التاريخ المتوقع</th><th>الجهة المنفِّذة</th><th></th></tr></thead>
+          <tbody id="tbody-maintenance">
+            <tr><td>1</td><td><input type="text" value="شبكة الكهرباء"></td><td><input type="text" value="فحص دوري"></td><td><select><option>شهري</option><option>ثلاثي</option><option>سنوي</option></select></td><td><input type="date"></td><td><input type="text"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+            <tr><td>2</td><td><input type="text" value="شبكة الماء والصرف الصحي"></td><td><input type="text" value="فحص دوري"></td><td><select><option>شهري</option><option>ثلاثي</option><option>سنوي</option></select></td><td><input type="date"></td><td><input type="text"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+            <tr><td>3</td><td><input type="text" value="أجهزة الإعلام الآلي"></td><td><input type="text" value="صيانة وقائية"></td><td><select><option>شهري</option><option>ثلاثي</option><option>سنوي</option></select></td><td><input type="date"></td><td><input type="text"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <button class="btn-add-row" onclick="addMaintenanceRow()">+ إضافة عملية صيانة</button>
+
+      <!-- ── جدول التوزيع الزمني الأسبوعي ── -->
+      <div class="field-section-title" style="background:#185FA5;color:#fff;padding:6px 14px;font-size:13.5px;font-weight:800;border-radius:4px;margin:16px 0 10px">الجزء ل — جدول التوزيع الزمني الأسبوعي للأنشطة (Emploi du Temps)</div>
+      <div class="info-box">يمكنك تعديل نص أي عمود من أعمدة التوقيت مباشرة (بما فيها الأعمدة الافتراضية)، أو إضافة عمود توقيت جديد بالكامل بالزر أدناه، وتحديد التوقيت والنشاط والمعلومات كما يناسب مؤسستك.</div>
+      <div class="table-wrapper">
+        <table class="dyn-table" id="table-emploi-temps" style="font-size:12px">
+          <thead>
+            <tr id="emploi-temps-header-row">
+              <th style="min-width:100px">اليوم / التوقيت</th>
+              <th class="et-time-col"><div class="et-col-wrap"><input type="text" class="et-col-input" value="الفترة الصباحية (08:00-12:00)"><button type="button" class="et-col-del" onclick="removeEmploiTempsColumn(this)" title="حذف هذا العمود">✕</button></div></th>
+              <th class="et-time-col"><div class="et-col-wrap"><input type="text" class="et-col-input" value="الفترة المسائية (13:00-17:00)"><button type="button" class="et-col-del" onclick="removeEmploiTempsColumn(this)" title="حذف هذا العمود">✕</button></div></th>
+              <th class="et-time-col"><div class="et-col-wrap"><input type="text" class="et-col-input" value="الفترة المسائية (17:00-21:00)"><button type="button" class="et-col-del" onclick="removeEmploiTempsColumn(this)" title="حذف هذا العمود">✕</button></div></th>
+              <th>المؤطر المسؤول</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-emploi-temps">
+            <tr><td class="label-cell">السبت</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
+            <tr><td class="label-cell">الأحد</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
+            <tr><td class="label-cell">الاثنين</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
+            <tr><td class="label-cell">الثلاثاء</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
+            <tr><td class="label-cell">الأربعاء</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
+            <tr><td class="label-cell">الخميس</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
+            <tr><td class="label-cell">الجمعة</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <button class="btn-add-row" onclick="addEmploiTempsColumn()">+ إضافة عمود توقيت جديد</button>
+
+      <!-- ── رزنامة الانفتاح على المحيط ── -->
+      <div class="field-section-title" style="background:#1D9E75;color:#fff;padding:6px 14px;font-size:13.5px;font-weight:800;border-radius:4px;margin:16px 0 10px">الجزء م — رزنامة الانفتاح على المحيط والزيارات الميدانية</div>
+      <div class="table-wrapper">
+        <table class="dyn-table" id="table-visite">
+          <thead><tr><th>#</th><th>المؤسسة / الجهة الشريكة</th><th>نوع الزيارة</th><th>الهدف التربوي</th><th>الفترة المبرمجة</th><th>عدد المستفيدين</th><th>المنشط المسؤول</th><th></th></tr></thead>
+          <tbody id="tbody-visite">
+            <tr><td>1</td><td><input type="text" placeholder="مدرسة، مستشفى، إدارة..."></td><td><select><option>زيارة تربوية</option><option>يوم مفتوح</option><option>شراكة ميدانية</option><option>تبادل شبابي</option></select></td><td><input type="text"></td><td><input type="text"></td><td><input type="number"></td><td><input type="text"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <button class="btn-add-row" onclick="addVisiteRow()">+ إضافة زيارة ميدانية</button>
+
+      <!-- ── برنامج المنخرطين ذوي الاحتياجات الخاصة ── -->
+      <div class="field-section-title" style="background:#BA7517;color:#fff;padding:6px 14px;font-size:13.5px;font-weight:800;border-radius:4px;margin:16px 0 10px">الجزء ن — برنامج متابعة المنخرطين ذوي الاحتياجات الخاصة</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>هل توجد فئة من ذوي الاحتياجات الخاصة؟</label>
+          <div class="radio-group">
+            <label class="radio-item"><input type="radio" name="besoins_spec" value="نعم"> نعم</label>
+            <label class="radio-item"><input type="radio" name="besoins_spec" value="لا"> لا</label>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>العدد المنخرط من ذوي الاحتياجات</label>
+          <input type="number" id="nb_besoins_spec" placeholder="عدد">
+        </div>
+      </div>
+      <div class="table-wrapper">
+        <table class="dyn-table" id="table-besoins-spec">
+          <thead><tr><th>#</th><th>نوع الإعاقة / الاحتياج</th><th>النشاط المقترح</th><th>التسهيلات المتوفرة</th><th>المؤطر المتخصص</th><th></th></tr></thead>
+          <tbody id="tbody-besoins-spec">
+            <tr><td>1</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td><td><button class="btn-del" onclick="delRow(this)">✕</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <button class="btn-add-row" onclick="addBesSpecRow()">+ إضافة حالة</button></div>
+
+      <div class="btn-toolbar">
+        <button class="btn-nav" onclick="goStep(5)">→ السابق</button>
+        <button class="btn-nav primary" onclick="goStep(7)">التالي ←</button>
+      </div>
+    </div>
+  </div>
+

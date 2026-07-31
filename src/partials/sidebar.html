@@ -1,0 +1,48 @@
+<button class="mobile-menu-toggle" id="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="فتح قائمة التنقل" aria-expanded="false" aria-controls="main-sidebar">☰</button>
+<div class="sidebar-backdrop" id="sidebar-backdrop" onclick="closeMobileMenu()"></div>
+
+<aside class="sidebar" id="main-sidebar">
+  <div class="sidebar-brand">
+    <div class="logo">📋 البرنامج التربوي</div>
+    <div class="sub">ديوان مؤسسات الشباب — وزارة الشباب</div>
+    <button class="sidebar-close-btn" id="sidebar-close-btn" onclick="closeMobileMenu()" aria-label="إغلاق القائمة">✕</button>
+  </div>
+  <nav class="sidebar-steps">
+    <div class="sidebar-group-title">الجزء الأول — الإطار العام</div>
+    <button class="step-btn active" onclick="goStep(0)"><span class="step-num">1</span><span>الإطار العام للبرنامج</span></button>
+
+    <div class="sidebar-group-title">الجزء الثاني — الإطار الخاص بالمؤسسة</div>
+    <button class="step-btn" onclick="goStep(1)"><span class="step-num">2</span><span>التعريف بالمؤسسة</span></button>
+    <button class="step-btn" onclick="goStep(2)"><span class="step-num">3</span><span>الإمكانيات البشرية</span></button>
+    <button class="step-btn" onclick="goStep(3)"><span class="step-num">4</span><span>التجهيزات والبنية</span></button>
+
+    <div class="sidebar-group-title">الجزء الثالث — مخطط العمل والأنشطة</div>
+    <button class="step-btn" onclick="goStep(4)"><span class="step-num">5</span><span>حصيلة الموسم السابق</span></button>
+    <button class="step-btn" onclick="goStep(5)"><span class="step-num">6</span><span>الأنشطة المبرمجة</span></button>
+    <button class="step-btn" onclick="goStep(6)"><span class="step-num">7</span><span>التنظيم البيداغوجي</span></button>
+    <button class="step-btn" onclick="goStep(7)"><span class="step-num">8</span><span>الجمعيات الناشطة</span></button>
+
+    <div class="sidebar-group-title">الجزء الرابع — الميزانية</div>
+    <button class="step-btn" onclick="goStep(8)"><span class="step-num">9</span><span>الميزانية التقديرية</span></button>
+
+    <div class="sidebar-group-title">الجزء الخامس — التقييم</div>
+    <button class="step-btn" onclick="goStep(9)"><span class="step-num">10</span><span>التقييم والتوقيعات</span></button>
+
+    <div class="sidebar-group-title">ملحق — المتابعة والإحصائيات</div>
+    <button class="step-btn" onclick="goStep(10)"><span class="step-num">11</span><span>📊 لوحة الإحصائيات والتقارير</span></button>
+  </nav>
+  <div class="sidebar-footer">
+    <button class="search-trigger" onclick="openSearch()">🔍 بحث سريع عن حقل...<kbd>Ctrl+K</kbd></button>
+    <button class="search-trigger" onclick="openAuditLog()">📜 سجل النشاط والتعديلات</button>
+    <button class="search-trigger" onclick="startTour()">❓ جولة تعريفية بالبرنامج</button>
+    <button class="search-trigger" onclick="fillDemoData()">🧪 تعبئة ببيانات تجريبية</button>
+    <button class="btn-mgr" onclick="openManager()">🗂 سجل البرامج المحفوظة</button>
+    <button class="btn-import" onclick="openImport()">📥 استيراد ملف JSON</button>
+    <button class="btn-save" onclick="quickSave()">💾 حفظ سريع</button>
+    <button class="btn-export" onclick="exportDoc()" style="margin-bottom:6px">📄 توليد وثيقة HTML</button>
+    <button class="btn-export" onclick="exportPDF()" style="background:#712B13;margin-bottom:6px">📕 تصدير PDF</button>
+    <button class="btn-export" onclick="openModal('modal-word')" style="background:#185FA5;margin-bottom:6px">📝 تصدير Word</button>
+    <button class="btn-lock" id="btn-lock-toggle" onclick="toggleLock()">🔒 قفل النموذج نهائيًا</button>
+    <div class="autosave-indicator" id="autosave-indicator">لم يتم الحفظ التلقائي بعد</div>
+  </div>
+</aside>

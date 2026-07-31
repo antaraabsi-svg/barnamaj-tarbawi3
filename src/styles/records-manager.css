@@ -1,0 +1,57 @@
+/* ── RECORDS MANAGER ── */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.55);z-index:500;align-items:center;justify-content:center}
+.modal-overlay.open{display:flex}
+.modal-box{background:#fff;border-radius:16px;width:92%;max-width:640px;max-height:88vh;overflow-y:auto;direction:rtl;box-shadow:0 8px 40px rgba(0,0,0,0.18)}
+.modal-head{position:sticky;top:0;background:#fff;padding:1rem 1.35rem;border-bottom:0.5px solid var(--border);display:flex;align-items:center;gap:10px;z-index:10}
+.modal-head h3{font-size:16px;font-weight:800;flex:1;color:var(--text)}
+.modal-close{background:none;border:none;font-size:22px;cursor:pointer;color:var(--muted);padding:2px 8px;border-radius:6px}
+.modal-close:hover{background:#f4f3ef}
+.modal-body{padding:1.25rem 1.35rem}
+.modal-footer{padding:.9rem 1.35rem;border-top:0.5px solid var(--border);display:flex;gap:8px;justify-content:flex-end}
+
+/* Records list */
+.rec-list{display:flex;flex-direction:column;gap:8px}
+.rec-item{background:#f9f9f7;border:0.5px solid var(--border);border-radius:10px;padding:.75rem 1rem;display:flex;align-items:center;gap:10px;transition:border-color .15s}
+.rec-item:hover{border-color:var(--green)}
+.rec-item-info{flex:1;min-width:0}
+.rec-item-name{font-size:14px;font-weight:700;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rec-item-meta{font-size:12px;color:var(--muted);margin-top:2px}
+.rec-actions{display:flex;gap:6px;flex-shrink:0}
+.btn-rec{border:none;border-radius:7px;padding:5px 12px;font-family:'Tajawal',sans-serif;font-size:12.5px;font-weight:600;cursor:pointer;transition:all .15s}
+.btn-rec.load{background:var(--green-light);color:var(--green-dark)}
+.btn-rec.load:hover{background:var(--green);color:#fff}
+.btn-rec.edit{background:var(--blue-light);color:var(--blue-dark)}
+.btn-rec.edit:hover{background:var(--blue);color:#fff}
+.btn-rec.del{background:#FEE2E2;color:#B91C1C}
+.btn-rec.del:hover{background:#EF4444;color:#fff}
+.btn-rec.export-json{background:var(--amber-light);color:var(--amber)}
+.btn-rec.export-json:hover{background:var(--amber);color:#fff}
+
+/* Rename modal */
+.rename-input{font-family:'Tajawal',sans-serif;font-size:14px;border:0.5px solid var(--border);border-radius:8px;padding:.6rem .75rem;width:100%;outline:none}
+.rename-input:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(29,158,117,0.12)}
+
+/* Import area */
+.import-drop{border:2px dashed var(--border);border-radius:10px;padding:2rem;text-align:center;cursor:pointer;transition:all .2s;background:#fafaf8}
+.import-drop:hover,.import-drop.dragover{border-color:var(--green);background:var(--green-light)}
+.import-drop p{font-size:13.5px;color:var(--muted);margin-bottom:.5rem}
+.import-drop .drop-icon{font-size:32px;margin-bottom:.5rem}
+
+/* Sidebar extra buttons */
+.btn-mgr{width:100%;background:var(--blue-light);color:var(--blue-dark);border:1.5px solid var(--blue);border-radius:10px;padding:.55rem;font-family:'Tajawal',sans-serif;font-size:13px;font-weight:600;cursor:pointer;margin-bottom:6px;transition:all .15s}
+.btn-mgr:hover{background:var(--blue);color:#fff}
+.btn-import{width:100%;background:var(--amber-light);color:var(--amber);border:1.5px solid var(--amber);border-radius:10px;padding:.55rem;font-family:'Tajawal',sans-serif;font-size:13px;font-weight:600;cursor:pointer;margin-bottom:6px;transition:all .15s}
+.btn-import:hover{background:var(--amber);color:#fff}
+
+/* Confirm dialog */
+.confirm-msg{font-size:14px;color:var(--text);line-height:1.65;margin-bottom:1rem}
+.empty-state{text-align:center;padding:2rem;color:var(--muted)}
+.diff-row{display:grid;grid-template-columns:130px 1fr 1fr;gap:8px;padding:8px 10px;border-bottom:0.5px solid var(--border);font-size:12.5px;align-items:start}
+.diff-row:last-child{border-bottom:none}
+.diff-label{font-weight:700;color:var(--muted)}
+.diff-old{color:#991B1B;background:#FEF2F2;border-radius:6px;padding:4px 8px;text-decoration:line-through;word-break:break-word}
+.diff-new{color:#085041;background:var(--green-light);border-radius:6px;padding:4px 8px;font-weight:600;word-break:break-word}
+.diff-head-row{display:grid;grid-template-columns:130px 1fr 1fr;gap:8px;padding:0 10px 8px;font-size:11px;font-weight:800;color:var(--muted);border-bottom:2px solid var(--border);margin-bottom:4px}
+.empty-state .es-icon{font-size:36px;margin-bottom:.5rem}
+.empty-state p{font-size:13.5px}
+

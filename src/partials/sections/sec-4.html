@@ -1,0 +1,43 @@
+  <div class="section" id="sec-4">
+    <div class="sec-head" style="background:var(--amber-light)">
+      <h2 style="color:#633806">الجزء الثالث — مخطط العمل: حصيلة الموسم السابق</h2>
+      <span class="sec-badge" style="background:var(--amber);color:#fff">إلزامي</span>
+    </div>
+    <div class="sec-body">
+      <div class="warn-box">أدخل معطيات الموسم السابق للمقارنة والتقييم. إذا كانت السنة الأولى اترك هذا القسم فارغاً.</div>
+      <div class="form-grid">
+        <div class="field"><label>إجمالي المنخرطين (الموسم السابق)</label><input type="number" id="total_membres_prev" placeholder="0"></div>
+        <div class="field"><label>تاريخ الإحصاء</label><input type="date" id="date_stat_prev"></div>
+      </div>
+
+      <div class="divider"></div>
+      <div class="sub-title">أ — حصيلة الأنشطة الدائمة</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-bilan-perm">
+        <thead><tr><th>#</th><th>النشاط</th><th>عدد النوادي</th><th>عدد المنخرطين</th><th>عدد المؤطرين</th><th>المجموع</th><th></th></tr></thead>
+        <tbody id="tbody-bilan-perm"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-bilan-perm',['','','','',''])">+ إضافة نشاط دائم</button>
+
+      <div class="divider"></div>
+      <div class="sub-title">ب — حصيلة الأنشطة المؤقتة والترفيهية</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-bilan-temp">
+        <thead><tr><th>#</th><th>النشاط</th><th>عدد النوادي</th><th>عدد المنخرطين</th><th>عدد المؤطرين</th><th>المجموع</th><th></th></tr></thead>
+        <tbody id="tbody-bilan-temp"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-bilan-temp',['','','','',''])">+ إضافة نشاط مؤقت</button>
+
+      <div class="divider"></div>
+      <div class="sub-title">ج — المشاركة في الفعاليات والمسابقات</div>
+      <div style="overflow-x:auto"><table class="dyn-table" id="table-bilan-comp">
+        <thead><tr><th>#</th><th>نوع التظاهرة</th><th>نوع النشاط</th><th>الجهة المنظمة</th><th>المستوى</th><th>النتائج المحققة</th><th></th></tr></thead>
+        <tbody id="tbody-bilan-comp"></tbody>
+      </table></div>
+      <button class="btn-add-row" onclick="addRow('tbody-bilan-comp',['','','','محلي|وطني|دولي',''])">+ إضافة تظاهرة</button>
+
+      <div class="btn-toolbar">
+        <button class="btn-nav" onclick="goStep(3)">→ السابق</button>
+        <button class="btn-nav primary" onclick="goStep(5)">التالي ←</button>
+      </div>
+    </div>
+  </div>
+

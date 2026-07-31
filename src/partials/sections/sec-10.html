@@ -1,0 +1,117 @@
+  <div class="section" id="sec-10">
+    <div class="sec-head" style="background:linear-gradient(90deg,#EEEDFE,#E6F1FB)">
+      <h2 style="color:#3C3489">ملحق — لوحة الإحصائيات والتقارير والمؤشرات</h2>
+      <span class="sec-badge" style="background:#534AB7;color:#fff">تلقائي</span>
+    </div>
+    <div class="sec-body">
+      <div class="info-box">تُبنى هذه اللوحة تلقائياً من البيانات التي أدخلتها في الأقسام السابقة (الإطار العام إلى التقييم). عند تعديل أي حقل أو استيراد/تحميل برنامج محفوظ، اضغط "🔄 تحديث الإحصائيات" لإعادة استخراج الأرقام والرسوم البيانية من أحدث المعطيات.</div>
+
+      <div class="dash-toolbar">
+        <button class="btn-nav primary" onclick="renderDashboard()" style="background:#534AB7;border-color:#534AB7">🔄 تحديث الإحصائيات</button>
+        <button class="btn-nav" onclick="printDashboard()" style="border-color:#185FA5;color:#185FA5">🖨 طباعة التقرير</button>
+        <button class="btn-nav" onclick="exportDashboardHTML()" style="border-color:#1D9E75;color:#1D9E75">📤 تصدير تقرير HTML</button>
+        <button class="btn-nav" onclick="exportDashboardPDF()" style="border-color:#712B13;color:#712B13">📕 تصدير PDF</button>
+        <button class="btn-nav" onclick="openManager()" style="border-color:#BA7517;color:#BA7517">🗂 حفظ / استرجاع برنامج</button>
+      </div>
+
+      <!-- ── OVERALL QUALITY SCORE ── -->
+      <div class="quality-score-card" id="quality-score-card"></div>
+
+      <!-- ── SMART ALERTS ── -->
+      <div class="dash-alerts" id="dash-alerts"></div>
+
+      <!-- ── KPI CARDS ── -->
+      <div class="sub-title">المؤشرات الرئيسية (KPIs)</div>
+      <div class="kpi-grid" id="kpi-grid"></div>
+
+      <!-- ── SEASON COMPARISON ── -->
+      <div class="divider"></div>
+      <div class="sub-title">مقارنة الموسم الحالي بالموسم السابق</div>
+      <div class="chart-grid">
+        <div class="chart-card chart-wide">
+          <div class="chart-title">📊 مقارنة المنخرطين والأنشطة بين الموسمين</div>
+          <div id="chart-season-compare" class="chart-body"></div>
+        </div>
+      </div>
+
+      <!-- ── CHARTS ROW 1 ── -->
+      <div class="divider"></div>
+      <div class="sub-title">التوزيع البشري والمالي</div>
+      <div class="chart-grid">
+        <div class="chart-card">
+          <div class="chart-title">🧑‍🤝‍🧑 توزيع الموارد البشرية حسب الفئة</div>
+          <div id="chart-staff" class="chart-body"></div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-title">⚖️ التوازن المالي: النفقات مقابل الإيرادات</div>
+          <div id="chart-budget-balance" class="chart-body"></div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-title">💰 توزيع النفقات حسب البند الرئيسي</div>
+          <div id="chart-budget-dep" class="chart-body"></div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-title">👦👧 توزيع منخرطي النوادي حسب الجنس</div>
+          <div id="chart-gender" class="chart-body"></div>
+        </div>
+      </div>
+
+      <!-- ── CHARTS ROW 2 ── -->
+      <div class="divider"></div>
+      <div class="sub-title">الأنشطة والتجهيزات والشراكات</div>
+      <div class="chart-grid">
+        <div class="chart-card chart-wide">
+          <div class="chart-title">🗓 عدد الأنشطة المبرمجة للموسم الجديد حسب المحور</div>
+          <div id="chart-activities" class="chart-body"></div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-title">🛠 مؤشر كفاية التجهيزات البيداغوجية</div>
+          <div id="chart-equipment" class="chart-body"></div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-title">🤝 الجمعيات الناشطة بالمؤسسة</div>
+          <div id="chart-assoc" class="chart-body"></div>
+        </div>
+      </div>
+
+      <!-- ── TIMELINE: NATIONAL/RELIGIOUS OCCASIONS ── -->
+      <div class="divider"></div>
+      <div class="sub-title">رزنامة زمنية للاحتفال بالأعياد الوطنية والدينية والعالمية</div>
+      <div class="chart-grid">
+        <div class="chart-card chart-wide">
+          <div class="chart-title">🗓 الخط الزمني للمناسبات المبرمجة</div>
+          <div id="chart-timeline" class="chart-body"></div>
+        </div>
+      </div>
+
+      <!-- ── CHARTS ROW 3 ── -->
+      <div class="divider"></div>
+      <div class="sub-title">مؤشرات التقييم الكمية ونسب تحقيق الأهداف</div>
+      <div class="chart-grid">
+        <div class="chart-card chart-wide">
+          <div class="chart-title">📈 المؤشرات الكمية للتقييم المتوقعة</div>
+          <div id="chart-indicators" class="chart-body"></div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-title">🎯 متوسط نسبة تحقيق الأهداف المسطَّرة</div>
+          <div id="chart-goals" class="chart-body"></div>
+        </div>
+      </div>
+
+      <!-- ── SUMMARY TABLE ── -->
+      <div class="divider"></div>
+      <div class="sub-title">جدول ملخص شامل للمؤشرات والإحصائيات</div>
+      <div class="table-wrapper">
+        <table class="dyn-table" id="table-dashboard-summary">
+          <thead><tr><th>#</th><th>المحور</th><th>المؤشر</th><th>القيمة</th><th>ملاحظة</th></tr></thead>
+          <tbody id="tbody-dashboard-summary"></tbody>
+        </table>
+      </div>
+
+      <div class="btn-toolbar">
+        <button class="btn-nav" onclick="goStep(9)">→ الرجوع إلى التقييم والتوقيعات</button>
+        <button class="btn-nav primary" onclick="exportDoc()">📄 توليد الوثيقة الرسمية الكاملة</button>
+      </div>
+    </div>
+  </div>
+

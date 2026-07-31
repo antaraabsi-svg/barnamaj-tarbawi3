@@ -1,0 +1,24 @@
+<!-- ════ AI ASSISTANT PANEL ════ -->
+<button class="ai-toggle" id="ai-toggle" onclick="toggleAI()" title="المساعد الذكي">
+  🤖 مساعد
+</button>
+
+<aside class="ai-panel" id="ai-panel">
+  <div class="ai-header">
+    <div class="ai-avatar">🤖</div>
+    <div class="ai-header-info">
+      <div class="ai-header-name">مساعد البرنامج التربوي</div>
+      <div class="ai-header-status" id="ai-status">● متصل ويعمل</div>
+    </div>
+    <button class="ai-close" onclick="toggleAI()">✕</button>
+  </div>
+  <div class="ai-messages" id="ai-messages"></div>
+  <div class="ai-suggestions" id="ai-suggestions" style="display:none">
+    <div class="ai-sug-title">💡 اقتراحات:</div>
+    <div id="ai-sug-list"></div>
+  </div>
+  <div class="ai-input-area">
+    <textarea class="ai-input" id="ai-input" placeholder="اسألني عن أي حقل أو اطلب مساعدة..." rows="1" onkeydown="aiInputKey(event)" oninput="autoResize(this)"></textarea>
+    <button class="ai-send" id="ai-send-btn" onclick="sendAIMessage()">➤</button>
+  </div>
+</aside>

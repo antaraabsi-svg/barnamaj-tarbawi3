@@ -1,0 +1,9 @@
+{
+  "name": "barnamaj-tarbawi-modular",
+  "version": "1.0.0",
+  "description": "البرنامج التربوي لمؤسسة الشباب — نسخة مُهيكَلة من ملفات متعددة",
+  "private": true,
+  "scripts": {
+    "build": "node build.js"
+  }
+}
